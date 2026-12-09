@@ -84,6 +84,7 @@ rules:
   - DOMAIN-SUFFIX,v2ex.com,airport
   - DOMAIN-SUFFIX,npdn.top,airport
   - DOMAIN-SUFFIX,gitlab.com,airport
+  - DOMAIN-SUFFIX,gitlab.net,airport
   - DOMAIN-SUFFIX,wikipedia.org,airport
   - DOMAIN-SUFFIX,wikimedia.org,airport
   - DOMAIN-SUFFIX,sourceforge.net,airport
@@ -99,4 +100,5 @@ rules:
   - DOMAIN-SUFFIX,winudf.com,airport
   - DOMAIN-SUFFIX,androidcombo.com,airport
   - DOMAIN-SUFFIX,cloudflare.com,airport
+  - DOMAIN-SUFFIX,auth.startpage.com,airport
   - MATCH,cloudflare

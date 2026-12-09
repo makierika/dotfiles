@@ -9,7 +9,7 @@ seatd
 dbus
 intel-microcode
 efibootmgr
-doas
+opendoas
 wev
 niri
 swaybg
