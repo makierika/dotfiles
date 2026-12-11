@@ -4,9 +4,9 @@
   "modules-left": [ "custom/holder", "niri/workspaces" ],
   "modules-center": [ "clock" ],
   "modules-right": [
-    "custom/icon",
+    "custom/iconcpu",
     "cpu",
-    "custom/icon2",
+    "custom/iconvolume",
     "wireplumber",
     "custom/holder",
     "custom/wlogout"
@@ -25,13 +25,14 @@
   "clock": {
     "interval": 60,
     "tooltip": false,
-    "format": "{:%a %d.%b %R}"
+    "format": "{:%a %d.%b %R}",
+    "on-click": "$HOME/.local/bin/weather"
   },
-  "custom/icon": {
+  "custom/iconcpu": {
     "tooltip": false,
     "format": "󰍛"
   },
-  "custom/icon2": {
+  "custom/iconvolume": {
     "tooltip": false,
     "format": ""
   },

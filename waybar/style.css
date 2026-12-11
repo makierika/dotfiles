@@ -41,13 +41,13 @@ window#waybar {
   color: #f3eeed;
 }
 
-#custom-icon {
+#custom-iconcpu {
   font-size: 24px;
   font-weight: bold;
   color: #f3eeed;
 }
 
-#custom-icon2 {
+#custom-iconvolume {
   font-size: 26px;
   font-weight: bold;
   color: #f3eeed;

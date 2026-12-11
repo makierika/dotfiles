@@ -101,4 +101,5 @@ rules:
   - DOMAIN-SUFFIX,androidcombo.com,airport
   - DOMAIN-SUFFIX,cloudflare.com,airport
   - DOMAIN-SUFFIX,auth.startpage.com,airport
+  - DOMAIN-SUFFIX,fontawesome.com,airport
   - MATCH,cloudflare
