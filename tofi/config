@@ -1,5 +1,5 @@
 anchor = top-left
-width = 20%
+width = 420
 height = 36
 margin-left = 400
 horizontal = true
@@ -8,7 +8,7 @@ font = monospace
 prompt-text = "."
 outline-width = 0
 border-width = 0
-result-spacing = 35
+result-spacing = 30
 text-color = #f3eeed
 selection-color = #7593af
 selection-match-color = #abc4ff
