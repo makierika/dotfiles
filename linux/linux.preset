@@ -1,6 +1,4 @@
 ALL_kver="/boot/vmlinuz"
-
 PRESETS=('default')
-
 default_config="/etc/mkinitcpio.conf"
 default_image="/boot/initramfs.img"

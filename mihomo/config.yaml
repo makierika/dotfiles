@@ -102,4 +102,5 @@ rules:
   - DOMAIN-SUFFIX,cloudflare.com,airport
   - DOMAIN-SUFFIX,auth.startpage.com,airport
   - DOMAIN-SUFFIX,fontawesome.com,airport
+  - DOMAIN-SUFFIX,codeberg.org,airport
   - MATCH,cloudflare
